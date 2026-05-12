@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Dados de Benefícios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #3e3e3e;
+        }
+        .ifood-red { color: #EA1D2C; }
+        .bg-ifood-red { background-color: #EA1D2C; }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .update-badge {
+            background-color: #e0e0e0;
+            color: #666;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="mb-10 flex flex-col md:flex-row md:items-center justify-between gap-4 border-b pb-6">
+            <div>
+                <h1 class="text-3xl font-bold text-gray-900">Painel de Controle de <span class="ifood-red">Dados de Benefícios</span></h1>
+                <p class="text-gray-600 mt-2">Acesso centralizado aos indicadores e agentes inteligentes.</p>
+            </div>
+            <div class="flex items-center">
+                <!-- iFood Style Logo Placeholder -->
+                <div class="bg-ifood-red text-white font-black text-2xl px-4 py-2 rounded-lg">iFood</div>
+            </div>
+        </header>
+
+        <!-- Grid de Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Card 1: [Dash] Operacional -->
+            <a href="https://datastudio.google.com/reporting/a32ee427-73b2-47f0-8c07-4b3e91986d43/page/FnkXF" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-red-600 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-red-600">Dashboard</span>
+                    <span class="update-badge">Atualização: Dia 05</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Operacional</h2>
+                <p class="text-sm text-gray-600 mb-4">Volumetrias atendimento e processos, reembolsos, faturamento.</p>
+                <div class="text-red-600 text-sm font-semibold flex items-center">
+                    Acessar DataStudio →
+                </div>
+            </a>
+
+            <!-- Card 2: Comportamento de benefícios -->
+            <a href="https://datastudio.google.com/reporting/61848872-dee5-4dd4-810b-c3068794e97e/page/igMMF" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-red-600 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-red-600">Indicadores</span>
+                    <span class="update-badge">Atualização: Dia 05</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Comportamento</h2>
+                <p class="text-sm text-gray-600 mb-4">Escolhas, eleições, lei 9656, detalhe de cada flexível.</p>
+                <div class="text-red-600 text-sm font-semibold flex items-center">
+                    Acessar DataStudio →
+                </div>
+            </a>
+
+            <!-- Card 3: [Agente] Agente realizado de benefícios -->
+            <a href="https://work.toqan.ai/spaces/join/b9318217-2a35-473a-bbaf-57fc344ed365" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-gray-900 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Agente IA</span>
+                    <span class="update-badge">Atualização: Dia 10</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Agente Realizado</h2>
+                <p class="text-sm text-gray-600 mb-4">Custo real pessoa a pessoa, com atualização de dados pessoais. Base desde Abril 2025.</p>
+                <div class="text-gray-900 text-sm font-semibold flex items-center">
+                    Acessar Toqan Space →
+                </div>
+            </a>
+
+            <!-- Card 4: [Agente] Flex consultor -->
+            <a href="https://work.toqan.ai/spaces/join/ef1031fc-968b-4fbe-9390-5567f0332792" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-gray-900 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Agente IA</span>
+                    <span class="update-badge">Atualização: Dia 10</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Flex Consultor</h2>
+                <p class="text-sm text-gray-600 mb-4">Relatório de escolhas detalhado, desde Fev/2026. Aprofundamento por eleição, nomes e dependentes.</p>
+                <div class="text-gray-900 text-sm font-semibold flex items-center">
+                    Acessar Toqan Space →
+                </div>
+            </a>
+
+            <!-- Card 5: [Agente] Comparador de rede plano de saúde -->
+            <a href="https://work.toqan.ai/spaces/join/ba6ac56e-80ba-47d9-9c8f-f83d73ffb4af" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-gray-900 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Agente IA</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Comparador de Redes</h2>
+                <p class="text-sm text-gray-600 mb-4">Base completa Unimed e Bradesco, permitindo a comparação entre planos e operadoras.</p>
+                <div class="text-gray-900 text-sm font-semibold flex items-center">
+                    Acessar Toqan Space →
+                </div>
+            </a>
+
+            <!-- Card 6: [Agente] Clube de vantagens iFood -->
+            <a href="https://work.toqan.ai/spaces/1cb79e8e-0b97-483d-aaa9-d047397111cb/200" target="_blank" class="block bg-white rounded-xl p-6 border-l-4 border-gray-900 shadow-sm card-hover transition-all duration-300">
+                <div class="flex justify-between items-start mb-4">
+                    <span class="text-xs font-bold uppercase tracking-wider text-gray-500">Agente IA</span>
+                    <span class="update-badge">Atualização: Dia 20</span>
+                </div>
+                <h2 class="text-xl font-bold mb-2 text-gray-800">Clube de Vantagens</h2>
+                <p class="text-sm text-gray-600 mb-4">Base fornecedores com descontos, oportunidades e parcerias exclusivas para Foodlovers.</p>
+                <div class="text-gray-900 text-sm font-semibold flex items-center">
+                    Acessar Toqan Space →
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500 text-sm">
+            <p>© 2026 iFood Benefits Data Panel. Uso interno e confidencial.</p>
+        </footer>
+    </div>
+</body>
+</html>
